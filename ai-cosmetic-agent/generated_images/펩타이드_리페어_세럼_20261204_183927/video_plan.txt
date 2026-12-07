@@ -1,0 +1,24 @@
+1. 광고 콘셉트: 히알루론산 보습에 펩타이드 리페어 컨셉을 담은, 매일 쓰는 프리미엄 안티에이징 세럼.
+
+2. 전체 분위기: 차분한 자연광, 세이지·딥그린 톤, 미니멀한 욕실 배경. 촉촉하고 절제된 프리미엄 무드.
+
+3. 장면별 스토리보드
+- 0~5초
+  - 화면: 세이지 그린 배경, 물방울 맺힌 유리 위 세럼 병 클로즈업.
+  - 카메라: 느린 슬로우 푸시인.
+  - 이미지 프롬프트: Close-up of a sleek deep-green dropper serum bottle on a wet glass surface, water droplets, soft sage-green natural light, minimal premium skincare ad, calm and clean.
+  - 자막: 매일 쓰는 프리미엄 안티에이징 세럼.
+
+- 5~10초
+  - 화면: 세럼을 손등에 한 방울 떨어뜨리고 히알루론산 보습감을 표현.
+  - 카메라: 매크로 클로즈업, 얕은 심도.
+  - 이미지 프롬프트: Macro shot of a clear serum drop gliding onto a hand, dewy hydrated texture, soft green-toned light, minimal premium skincare visual.
+  - 자막: 히알루론산으로 촉촉하게.
+
+- 10~15초
+  - 화면: 그린 패키지와 제품 로고, 간결한 루틴 이미지.
+  - 카메라: 천천히 옆으로 이동 후 정지.
+  - 이미지 프롬프트: Elegant deep-green serum bottle centered on a minimal bathroom shelf, soft morning light, clean premium skincare routine, subtle green accents.
+  - 자막: 펩타이드 리페어 세럼.
+
+4. 내레이션: 히알루론산 보습 기반에 펩타이드 리페어 컨셉을 더한 데일리 세럼. 매일의 루틴에 프리미엄 안티에이징을 담았습니다.
